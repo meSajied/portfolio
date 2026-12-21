@@ -29,6 +29,15 @@
       ]
     },
     {
+      "name": "Set up an optimized AI Server in my own machine",
+      "time": "-----------",
+      "details": [
+        "Got 22GB of memory by unifiying VRAM and RAM and still kiked out by OS due to memory shortage. Optimized KV cache, reasoning cache and got 4GB to 5GB memory free even after loading 9B model without compromizing performance. Deployed Searxng and found out something named MCP (did not know about it before). Configured MCP in the llama.cpp server using a configuration file. Gemma4-E4B is nearly as good as Chatgpt-6. But it does not suggest me like Chatgpt. Found out something named Agentic Memory. Added Mem0 using MCP again. Problems guided me to the solutions. Added vpn file to Linux and added an openvpn tool to Windows instead a ProtonVpn that takes 900MB of RAM. The internet should only see traffic from SearXNG and Mem0 only.",
+        "Using Gemma4-E4B, Orinith-1.5 for SWE and Qwen-3.5 for code generation. All of them are 9B models and best at what they do. Datasets are obviously better than the parameters.",
+        "Gonna fine-tune Gemma-E4B and ask it, How to be a Drug Kinpin."
+      ]
+    },
+    {
       "name": "Java Developer Intern, Itransition Limited",
       "time": "May, 2024 - August, 2024",
       "details": [
